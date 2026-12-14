@@ -29,6 +29,8 @@ Sousa-Leite, M., Costa, R., Figueiredo, B., & Gameiro, S. (2026). Mixed-methods 
 **Recruitment materials:** Materials used in recruitment, including information sheet and informed consent, information flyer and poster of Beyond Fertility. 
 
 
+
+
 References used here: 
 - Craig, P., Dieppe, P., Macintyre, S., Michie, S., Nazareth, I., Petticrew, M., & Medical Research Council, G. (2008). Developing and evaluating complex interventions: the new Medical Research Council guidance. BMJ, 337, a1655. https://doi.org/10.1136/bmj.a1655 
 - Gameiro, S., & Finnigan, A. (2017). Long-term adjustment to unmet parenthood goals following ART: a systematic review and meta-analysis. Hum Reprod Update, 23(3), 322-337. https://doi.org/10.1093/humupd/dmx001 
