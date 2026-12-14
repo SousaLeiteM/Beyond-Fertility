@@ -6,8 +6,11 @@ Beyond Fertility is a brief face-to-face (in-person/online) psychosocial interve
 **Registration:** ISRCTN85897617: https://www.isrctn.com/ISRCTN85897617?q=beyond%20Fertility&filters=&sort=date&offset=7&totalResults=15&page=1&pageSize=10 
 
 **Published articles associated with this project:**
+
 Sousa-Leite, M., Fernandes, M., Reis, S., Costa, R., Figueiredo, B., & Gameiro, S. (2022). Feasibility and acceptability of psychosocial care for unsuccessful fertility treatment. Health Expect, 25(6), 2902-2913. https://doi.org/10.1111/hex.13598 
+
 Sousa-Leite, M., Costa, R., Figueiredo, B., & Gameiro, S. (2023). Discussing the possibility of fertility treatment being unsuccessful as part of routine care offered at clinics: patients' experiences, willingness, and preferences. Hum Reprod, 38(7), 1332-1344. https://doi.org/10.1093/humrep/dead096 
+
 Sousa-Leite, M., Costa, R., Figueiredo, B., & Gameiro, S. (2026). Mixed-methods pilot feasibility single-arm trial of Beyond Fertility: a brief face-to-face psychosocial intervention to promote patients' adjustment to the end of unsuccessful fertility treatment. Pilot Feasibility Stud, 12(1). https://doi.org/10.1186/s40814-026-01778-x 
 
 
