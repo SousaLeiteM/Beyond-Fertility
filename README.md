@@ -2,11 +2,14 @@
 Beyond Fertility is a brief face-to-face (in-person/online) psychosocial intervention designed to support patients adjusting to the end of unsuccessful fertility treatment. Beyond Fertility’s development and evaluation process followed the Medical Research Council (MRC) framework for systematically developing complex interventions (Craig et al., 2008; Skivington et al., 2021). Beyond Fertility falls into specialised psychosocial care designed to be delivered by a mental healthcare professional. It is informed by the Three Tasks Model (3TM), a comprehensive guidance informed by an in-depth systematic review of how people adjust to unmet parenthood goals (Gameiro & Finnigan, 2017), and applies contextual cognitive behavioural therapeutic (CCBT) principles (Hayes et al., 2013), in particular from Acceptance and Commitment Therapy (ACT) and self-compassion (Gloster et al., 2020; Neff & Tirch, 2013) as the underlying therapeutic framework. These principles currently gather the most convincing, high-quality evidence for leading to effective psychosocial interventions and constitute an adequate framework for targeting the 3TM mechanisms of change (Hayes et al., 2013).
 
 **Status:** in progress
+
 **Registration:** ISRCTN85897617: https://www.isrctn.com/ISRCTN85897617?q=beyond%20Fertility&filters=&sort=date&offset=7&totalResults=15&page=1&pageSize=10 
+
 **Published articles associated with this project:**
 Sousa-Leite, M., Fernandes, M., Reis, S., Costa, R., Figueiredo, B., & Gameiro, S. (2022). Feasibility and acceptability of psychosocial care for unsuccessful fertility treatment. Health Expect, 25(6), 2902-2913. https://doi.org/10.1111/hex.13598 
 Sousa-Leite, M., Costa, R., Figueiredo, B., & Gameiro, S. (2023). Discussing the possibility of fertility treatment being unsuccessful as part of routine care offered at clinics: patients' experiences, willingness, and preferences. Hum Reprod, 38(7), 1332-1344. https://doi.org/10.1093/humrep/dead096 
 Sousa-Leite, M., Costa, R., Figueiredo, B., & Gameiro, S. (2026). Mixed-methods pilot feasibility single-arm trial of Beyond Fertility: a brief face-to-face psychosocial intervention to promote patients' adjustment to the end of unsuccessful fertility treatment. Pilot Feasibility Stud, 12(1). https://doi.org/10.1186/s40814-026-01778-x 
+
 
 ## REPOSITORY CONTENTS
 
