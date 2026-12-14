@@ -17,17 +17,17 @@ Sousa-Leite, M., Costa, R., Figueiredo, B., & Gameiro, S. (2026). Mixed-methods 
 
 ## REPOSITORY CONTENTS
 
-**Protocol:** The study protocol, describing the design, participants, procedures, outcomes and data analysis plan.
+**Logic model:** The logic model of Beyond Fertility, presenting the resources used to inform its development (inputs), the planned activities designed to target specific mechanisms of change (psychosocial processes) (outputs), and the changes that are expected to be seen in real life after the planned activities are reached (outcomes).
 
-**SAP:** The Statistical Analysis Plan (SAP), which specifies, before analysis, the hypotheses, statistical models, handling of missing data and sensitivity analyses.
-
-**TIDieR:** The Template for Intervention Description and Replication (TIDieR) checklist (Hoffmann et al., 2014), a structured description of the intervention (why, what, who provided it, how, where, when and how much, tailoring, and fidelity).
-
-**Logic model:** The logic model of the Beyond Fertility psychosocial intervention presents the resources used to inform its development (inputs), the planned activities designed to target specific mechanisms of change (psychosocial processes) (outputs), and the changes that are expected to be seen in real life after the planned activities are reached (outcomes).
+**TIDieR:** The Template for Intervention Description and Replication (TIDieR) checklist (Hoffmann et al., 2014), a structured description of Beyond Fertility (why, what, who provided it, how, where, when and how much, tailoring, and fidelity).
 
 **Sessions:** A comprehensive description of each therapeutic session of Beyond Fertility, including duration, specific goals, a step-by-step explanation of each therapeutic activity, and the required materials (only available in Portuguese at the moment)
 
-**Recruitment materials:** Materials used in recruitment, including information sheet and informed consent, information flyer and poster of Beyond Fertility. 
+**Protocol:** The study protocol of the Randomised Controlled Trial (RCT) of Beyond Fertility, describing the design, participants, procedures, outcomes and data analysis plan.
+
+**SAP:** The Statistical Analysis Plan (SAP) of the RCT, which specifies the goals and hypotheses, statistical models, handling of missing data and sensitivity analyses.
+
+**Recruitment materials:** Materials used in the recruitment process of participants for the RCT, including the Beyond Fertility information flyer and poster displayed at the fertility centres. 
 
 **Code:** Code used to do the data analyses. 
 
