@@ -16,23 +16,17 @@ Sousa-Leite, M., Costa, R., Figueiredo, B., & Gameiro, S. (2026). Mixed-methods 
 
 ## REPOSITORY CONTENTS
 
-Protocol/
-The study protocol, describing the design, participants, procedures, outcomes and data analysis plan.
+**Protocol:** The study protocol, describing the design, participants, procedures, outcomes and data analysis plan.
 
-SAP/
-The Statistical Analysis Plan (SAP), which specifies, before analysis, the hypotheses, statistical models, handling of missing data and sensitivity analyses.
+**SAP:** The Statistical Analysis Plan (SAP), which specifies, before analysis, the hypotheses, statistical models, handling of missing data and sensitivity analyses.
 
-TIDieR/
-The Template for Intervention Description and Replication (TIDieR) checklist (Hoffmann et al., 2014), a structured description of the intervention (why, what, who provided it, how, where, when and how much, tailoring, and fidelity).
+**TIDieR:** The Template for Intervention Description and Replication (TIDieR) checklist (Hoffmann et al., 2014), a structured description of the intervention (why, what, who provided it, how, where, when and how much, tailoring, and fidelity).
 
-Logic model/
-The logic model of the Beyond Fertility psychosocial intervention presents the resources used to inform its development (inputs), the planned activities designed to target specific mechanisms of change (psychosocial processes) (outputs), and the changes that are expected to be seen in real life after the planned activities are reached (outcomes).
+**Logic model:** The logic model of the Beyond Fertility psychosocial intervention presents the resources used to inform its development (inputs), the planned activities designed to target specific mechanisms of change (psychosocial processes) (outputs), and the changes that are expected to be seen in real life after the planned activities are reached (outcomes).
 
-Sessions/
-A description of each session of Beyond Fertility, including duration, objectives, tasks,  activities, and materials. 
+**Sessions:** A description of each session of Beyond Fertility, including duration, objectives, tasks,  activities, and materials. 
 
-Recruitment materials/
-Materials used in recruitment, including information sheet and informed consent, information flyer and poster of Beyond Fertility. 
+**Recruitment materials:** Materials used in recruitment, including information sheet and informed consent, information flyer and poster of Beyond Fertility. 
 
 
 References used here: 
