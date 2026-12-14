@@ -24,10 +24,11 @@ Sousa-Leite, M., Costa, R., Figueiredo, B., & Gameiro, S. (2026). Mixed-methods 
 
 **Logic model:** The logic model of the Beyond Fertility psychosocial intervention presents the resources used to inform its development (inputs), the planned activities designed to target specific mechanisms of change (psychosocial processes) (outputs), and the changes that are expected to be seen in real life after the planned activities are reached (outcomes).
 
-**Sessions:** A description of each session of Beyond Fertility, including duration, objectives, tasks,  activities, and materials. 
+**Sessions:** A comprehensive description of each therapeutic session of Beyond Fertility, including duration, specific goals, a step-by-step explanation of each therapeutic activity, and the required materials (only available in Portuguese at the moment)
 
 **Recruitment materials:** Materials used in recruitment, including information sheet and informed consent, information flyer and poster of Beyond Fertility. 
 
+**Coding:** Code used to do the data analyses. 
 
 
 
