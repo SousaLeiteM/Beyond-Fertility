@@ -28,7 +28,7 @@ Sousa-Leite, M., Costa, R., Figueiredo, B., & Gameiro, S. (2026). Mixed-methods 
 
 **Recruitment materials:** Materials used in recruitment, including information sheet and informed consent, information flyer and poster of Beyond Fertility. 
 
-**Coding:** Code used to do the data analyses. 
+**Code:** Code used to do the data analyses. 
 
 
 
