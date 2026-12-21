@@ -29,8 +29,6 @@ Sousa-Leite, M., Costa, R., Figueiredo, B., & Gameiro, S. (2026). Mixed-methods 
 
 **Recruitment materials:** Materials used in the recruitment process of participants for the RCT, including the Beyond Fertility information flyer and poster displayed at the fertility centres. 
 
-**Code:** Code used to do the data analyses. 
-
 
 
 
